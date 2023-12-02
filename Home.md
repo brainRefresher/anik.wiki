@@ -1,0 +1,2 @@
+![my_pic](/anik's birthday website project\IMG_20220612_1504573.jpg)Welcome to the anik wiki!
+![anik_pic](/![mummy](/anik's birthday website project\IMG_20220627_190854.jpg)anik's birthday website project\WhatsApp Image 2023-12-02 at 18.36.59_53b8f6a1.jpg)![anik_pic2](/anik's birthday website project\85554.jpg)
